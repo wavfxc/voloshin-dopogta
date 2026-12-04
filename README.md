@@ -17,7 +17,7 @@
 1. В первом окне CMD: `python smtp_server.py`
 2. Во втором окне CMD: `python smtp_client.py`
 
-Клиент формирует письмо (тема «Задание №7. Работа с SMTP», отправитель student@example.com, получатель teacher@example.com, части: text/plain, text/html и вложение «вложение.txt»), подключается к 127.0.0.1:1025, получает ответ 250 на EHLO и отправляет письмо. Сервер принимает команды ehlo, mail from, rcpt to, data и QUIT и сохраняет письмо в файл полученное_письмо.eml, размер письма — 2311 байт.
+Клиент формирует письмо (тема «Задание №7. Работа с SMTP», отправитель student@example.com, получатель teacher@example.com, части: text/plain, text/html и вложение «вложение.txt»), подключается к 127.0.0.1:1025, получает ответ 250 на EHLO и отправляет письмо. Сервер принимает команды ehlo, mail from, rcpt to, data и QUIT и сохраняет письмо в файл полученное_письмо.eml, размер письма — 2261 байт.
 
 Для настоящего почтового сервера настройки задаются переменными окружения SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, SMTP_TLS, SMTP_FROM и SMTP_TO.
 
